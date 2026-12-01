@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "repository": "SpencerWoo/bot_flag_carriers",
+  "remote": "origin",
+  "source_branch": "main",
+  "coordination_branch": "botmaster/coordination",
+  "tool_url": "git@github.com:SpencerWoo/bot_master.git",
+  "tool_commit": "7f984117aecbfaa0545bcfb8c85c42692a4c6ea4",
+  "tool_sha256": "9369cf5a925cb44e3d9e41a0844926ad9b1029718f99d2c523895528e90f6de2"
+}
