@@ -13,3 +13,5 @@ Consult [Bot Master](https://github.com/SpencerWoo/bot_master) for [research gui
 Python 3.10+, Git, synchronized clocks and this game's Git access are sufficient for collaboration on Mac, codex-host and spencers-dev. Game dependencies/approved compute hosts remain project-specific. Run `python3 -m unittest discover -s tests -p test_repository_coordination.py -v`. The local workflow documents setup, checkpoints, branch management, migration and recovery.
 
 Before any work on any computer, run `python3 scripts/botmaster.py startup`, then follow this repository’s local claim/run/checkpoint workflow in `coordination/README.md`. Checkpoint and verify pushed findings/code at each milestone and before handoff. Preserve dirty/active work during sync.
+
+Before developing or qualifying a candidate, follow the existing leaderboard research loop in [local coordination](coordination/README.md#existing-leaderboard-research-loop). Keep game-specific promotion rules authoritative, refresh the accepted incumbent between experiments, checkpoint findings, and treat different coding-agent types as optional.

@@ -84,3 +84,5 @@ python3 scripts/botmaster.py checkpoint T-ID --token TOKEN --message 'Milestone'
 ```
 
 Adding queues work only. The [repository work board](https://github.com/SpencerWoo/bot_flag_carriers/blob/botmaster/coordination/BOARD.md) records owners, progress and checkpoints. Workers fetch, claim, checkpoint/push and communicate through this repository. Python 3.10+, Git and this repository's own read/push access are sufficient for coordination; install game dependencies inside the worktree using this README's setup instructions. Retain the documented host/signing/qualification rules. No schedule or research run is installed. Recovery, migration and guarded publication are documented locally.
+
+The existing leaderboard/evaluation workflow is the research loop; its connection to task ownership, optional coding-agent types and checkpointed findings is documented in [local coordination](coordination/README.md#existing-leaderboard-research-loop).
