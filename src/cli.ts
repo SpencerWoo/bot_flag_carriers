@@ -15,10 +15,16 @@ import { runLeague } from "./league-session.js";
 import { currentMaster, masterCommand } from "./master-league.js";
 import { initial, step } from "./simulator.js";
 const [command = "help", ...args] = process.argv.slice(2);
-if (["learn", "research", "tune"].includes(command) ||
-    (command === "master" && !["help", "status", "leaderboard", "history"].includes(args[0] || "help"))) {
-  execFileSync(process.env.BOTMASTER_PYTHON || "python3",
-    ["scripts/botmaster.py", "worker-guard"], { stdio: "inherit" });
+if (
+  ["learn", "research", "tune"].includes(command) ||
+  (command === "master" &&
+    !["help", "status", "leaderboard", "history"].includes(args[0] || "help"))
+) {
+  execFileSync(
+    process.env.BOTMASTER_PYTHON || "python3",
+    ["scripts/botmaster.py", "worker-guard"],
+    { stdio: "inherit" },
+  );
 }
 const option = (key: string, fallback: string) => {
   const i = args.indexOf("--" + key);
