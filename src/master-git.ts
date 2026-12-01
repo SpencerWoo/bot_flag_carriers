@@ -177,6 +177,22 @@ export function publishTree(p: Publication) {
     git(["rev-parse", p.commit + "^{tree}"]).trim() !== p.tree
   )
     throw Error("Prepared Git commit mismatch");
+  const task = process.env.BOTMASTER_TASK_ID;
+  const token = process.env.BOTMASTER_CLAIM_TOKEN;
+  if (task || token) {
+    if (!task || !token) throw Error("Incomplete repository task ownership");
+    const root = process.env.BOTMASTER_COORD_REPO || checkout();
+    const config = JSON.parse(fs.readFileSync(path.join(root, ".botmaster.json"), "utf8"));
+    if (config.source_branch !== p.branch || config.remote !== remoteName())
+      throw Error("Coordinated publication target differs from repository configuration");
+    execFileSync(process.env.BOTMASTER_PYTHON || "python3", [
+      path.join(root, "scripts/botmaster.py"), "publish-prepared", task,
+      "--token", token, "--result-commit", p.commit,
+      "--expected-source", p.expectedHead, "--object-repo", checkout(),
+      "--evidence", "Flag Carriers qualification " + p.id,
+    ], { cwd: root, env: process.env, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    return; // A failed ownership check must never fall back to an unguarded publisher.
+  }
   try {
     git([
       "push",

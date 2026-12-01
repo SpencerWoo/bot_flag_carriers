@@ -69,16 +69,18 @@ Master promotion measures local strength. The website restricts controlled test-
 
 Run `npm test` for the tests and production build, or `npm run check` for static type checking.
 
-## Shared research and multi-computer work
+## Repository collaboration
 
-[Bot Master](https://github.com/SpencerWoo/bot_master) supplies research inspiration, [leaderboard guidelines](https://github.com/SpencerWoo/bot_master/blob/main/guidelines/leaderboards.md), and [task coordination](https://github.com/SpencerWoo/bot_master/blob/main/guidelines/coordination.md). This game's evaluation and promotion rules stay here.
+This repository owns its [local collaboration workflow](coordination/README.md), coordinator and tests. [Bot Master](https://github.com/SpencerWoo/bot_master) provides generic guidelines/research inspiration, with no runtime dependency.
 
 ```sh
 python3 scripts/botmaster.py list
-python3 scripts/botmaster.py add 'A bounded task' --description 'Acceptance and evidence'
-# After explicit authorization to work, claim an actual returned task ID:
+python3 scripts/botmaster.py watch --interval 15
+python3 scripts/botmaster.py add 'Bounded task' --description 'Acceptance and evidence'
+# After explicit authorization, use an actual returned task ID/token:
 python3 scripts/botmaster.py claim T-ID --owner HOST:SESSION
 python3 scripts/botmaster.py run T-ID --token TOKEN --execute --command COMMAND ARGUMENTS
+python3 scripts/botmaster.py checkpoint T-ID --token TOKEN --message 'Milestone' --path FILE
 ```
 
-Adding queues work only. The [live work board](https://github.com/SpencerWoo/bot_flag_carriers/blob/botmaster/coordination/BOARD.md) records tasks, owners, work branches and evidence. The wrapper requires Python 3.10+, Git and read/push access to this repository and private Bot Master; it verifies the pinned shared tool, fetches current state/source, and runs work in an isolated worktree. No recurring job is installed. On Mac, codex-host and spencers-dev use the same coordination commands; retain this game's toolchain and approved-host requirements. See [AGENTS.md](AGENTS.md) and the shared workflow for signing, progress, qualification exclusivity, lease recovery and reviewed completion.
+Adding queues work only. The [repository work board](https://github.com/SpencerWoo/bot_flag_carriers/blob/botmaster/coordination/BOARD.md) records owners, progress and checkpoints. Workers fetch, claim, checkpoint/push and communicate through this repository. Python 3.10+, Git and this repository's own read/push access are sufficient for coordination; install game dependencies inside the worktree using this README's setup instructions. Retain the documented host/signing/qualification rules. No schedule or research run is installed. Recovery, migration and guarded publication are documented locally.
