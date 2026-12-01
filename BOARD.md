@@ -1,6 +1,6 @@
-# Shared work board
+# Repository work board
 
-Generated from state.json; update through Bot Master.
+Generated from state.json by this repository's coordinator.
 
 | Task | Status | Owner | Lease expires (UTC) | Work / evidence |
 | --- | --- | --- | --- | --- |
