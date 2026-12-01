@@ -60,3 +60,13 @@ The native `publishTree` path delegates coordinated promotions to local `publish
 For a coordinated native publisher, the local runner supplies `BOTMASTER_TASK_ID`, `BOTMASTER_CLAIM_TOKEN`, `BOTMASTER_COORD_REPO` and `BOTMASTER_PYTHON`. Project publication adapters call `publish-prepared` with the prepared result commit, frozen expected source, object-repository path and acceptance evidence. That command first requires qualification ownership, then uses an atomic source/state push; it never grades the game result itself.
 
 Native publication adapter checks: `node --test tests/coordination_publication.test.mjs` (no game/network credentials required).
+
+## Before work and at handoff
+
+On every computer, run `python3 scripts/botmaster.py startup` before selecting work. It fetches source and the remote board, and fast-forwards only a clean checkout on the configured source branch. Dirty or diverged checkouts require an explicit checkpoint/merge; preserve them. On a feature branch, update the local workflow deliberately from the source branch or use a current canonical checkout. `claim` and `run` fetch again and refuse stale or modified coordination files. Run the command again after startup updates the implementation.
+
+Use `claim` followed by `run --execute` for authorized work; a queued task does not authorize execution. Keep the heartbeat supervisor running. Fetch board/source changes at each new task and validation/promotion boundary; use `watch` while monitoring other workers. Existing worktrees stay pinned to their base; merge and revalidate upstream changes explicitly before promotion.
+
+Write findings to a tracked research file, including negative results, evidence and next steps. At each meaningful finding, completed experiment, code milestone, before switching computers, and before stopping, run `checkpoint ID --token TOKEN --message SUMMARY --path FILE` (repeat `--path` for each intended file). Inspect staged changes first; keep credentials and bulk artifacts outside Git. Confirm the remote checkpoint before handoff. Never claim local-only work is recoverable. A successful command with uncheckpointed tracked or untracked files returns 75; `release` and `review` refuse pending changes. Command exit/progress is pushed to the coordination branch even when no source files change. Ignored experiment outputs must be summarized in tracked findings and stored through the game's artifact policy.
+
+A stale, offline or read-only computer must stop before claiming new work. No script can force an offline machine to pull or prevent arbitrary commands that bypass the workflow; machine launchers and agent instructions must invoke the local coordinator. Preserve active work while updating those launchers.

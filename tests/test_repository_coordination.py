@@ -9,6 +9,7 @@ import tempfile
 import threading
 import time
 import unittest
+from unittest.mock import patch
 
 MODULE = Path(__file__).resolve().parents[1] / "coordination/botmaster.py"
 LAUNCHER = MODULE.parent / "launcher.py"
@@ -134,7 +135,7 @@ class CoordinationTests(unittest.TestCase):
         result = git(path, "rev-parse", "HEAD")
         with self.assertRaises(bm.CoordinationError):
             self.ra.update(key, claim["token"], "review", evidence="test report", result_commit=result)
-        git(path, "push", "origin", claim["task"]["work_branch"])
+        self.ra.checkpoint(key, claim["token"], "record pushed result")
         self.ra.update(key, claim["token"], "review", evidence="test report", result_commit=result)
         with self.assertRaisesRegex(bm.CoordinationError, "not merged"):
             self.ra.done(key, "merge evidence")
@@ -184,7 +185,8 @@ class CoordinationTests(unittest.TestCase):
         claim = self.ra.claim(key, "host-a")
         result = bm.run_owned(self.ra, key, claim["token"], [sys.executable, "-c",
             "import os,pathlib;pathlib.Path('output.txt').write_text(os.environ['BOTMASTER_TASK_ID'])"])
-        self.assertEqual(result["exit_code"], 0)
+        self.assertEqual(result["exit_code"], 75)
+        self.assertTrue(result["checkpoint_required"])
         self.assertEqual((Path(result["worktree"]) / "output.txt").read_text(), key)
         self.assertEqual(self.rb.snapshot()[1]["tasks"][key]["status"], "running")
         self.assertEqual(git(self.a, "rev-parse", "main"), git(self.b, "rev-parse", "main"))
@@ -216,9 +218,66 @@ class CoordinationTests(unittest.TestCase):
         self.assertEqual(json.loads(output)["tasks"], {})
         self.assertFalse((self.a / ".git/botmaster/tool-cache").exists())
 
+    def install_workflow(self, root):
+        (root / ".botmaster.json").write_text(json.dumps(self.config))
+        (root / "scripts").mkdir(exist_ok=True)
+        (root / "coordination").mkdir(exist_ok=True)
+        (root / "scripts/botmaster.py").write_bytes(LAUNCHER.read_bytes())
+        (root / "coordination/botmaster.py").write_bytes(MODULE.read_bytes())
+        git(root, "add", ".botmaster.json", "scripts/botmaster.py", "coordination/botmaster.py")
+        git(root, "commit", "-qm", "install workflow")
+        git(root, "push", "origin", "main")
+
+    def test_startup_syncs_clean_source_and_rejects_stale_feature_workflow(self):
+        self.install_workflow(self.a)
+        with self.assertRaisesRegex(bm.CoordinationError, "stale"):
+            self.rb.startup()
+        result = self.rb.startup(sync=True)
+        self.assertTrue(result["workflow_current"])
+        self.assertEqual(git(self.a, "rev-parse", "HEAD"), git(self.b, "rev-parse", "HEAD"))
+        (self.b / "source.txt").write_text("local work")
+        with self.assertRaisesRegex(bm.CoordinationError, "preserved"):
+            self.rb.startup(sync=True)
+        self.assertEqual((self.b / "source.txt").read_text(), "local work")
+
+    def test_success_with_uncheckpointed_findings_fails_and_blocks_handoff(self):
+        key = self.task(); claim = self.ra.claim(key, "a")
+        result = bm.run_owned(self.ra, key, claim["token"], [sys.executable, "-c",
+            "open('findings.md','w').write('new finding')"])
+        self.assertEqual(result["exit_code"], 75)
+        self.assertTrue(result["checkpoint_required"])
+        with self.assertRaisesRegex(bm.CoordinationError, "Checkpoint"):
+            self.ra.update(key, claim["token"], "release")
+        self.ra.checkpoint(key, claim["token"], "research finding", ["findings.md"])
+        self.ra.update(key, claim["token"], "release")
+        resumed = self.rb.claim(key, "b")
+        path = self.rb.worktree(key, resumed["token"])
+        self.assertEqual((path / "findings.md").read_text(), "new finding")
+
+    def test_native_worker_requires_supervised_current_claim_worktree(self):
+        self.install_workflow(self.a)
+        key = self.task(); claim = self.ra.claim(key, "a")
+        path = self.ra.worktree(key, claim["token"])
+        worker = bm.Repo(path, self.config)
+        with patch.dict(os.environ, {}, clear=True):
+            with self.assertRaisesRegex(bm.CoordinationError, "claim"):
+                worker.worker_guard()
+        env = {"BOTMASTER_TASK_ID": key, "BOTMASTER_CLAIM_TOKEN": claim["token"],
+               "BOTMASTER_GENERATION": str(claim["task"]["generation"])}
+        with patch.dict(os.environ, env):
+            with self.assertRaisesRegex(bm.CoordinationError, "supervised"):
+                worker.worker_guard()
+            self.ra.run_state(key, claim["token"], "test-run")
+            self.assertTrue(worker.worker_guard()["supervised"])
+            with self.assertRaisesRegex(bm.CoordinationError, "supervised"):
+                self.ra.worker_guard()
+            with patch.dict(os.environ, {"BOTMASTER_GENERATION": "999"}):
+                with self.assertRaisesRegex(bm.CoordinationError, "supervised"):
+                    worker.worker_guard()
+
     def test_failed_command_exit_code_is_propagated(self):
         key = self.task(); claim = self.ra.claim(key, "a")
-        (self.a / ".botmaster.json").write_text(json.dumps(self.config))
+        self.install_workflow(self.a)
         result = subprocess.run([sys.executable, str(MODULE), "--repo", str(self.a), "run", key,
             "--token", claim["token"], "--execute", "--command", sys.executable, "-c",
             "raise SystemExit(7)"], capture_output=True, text=True)

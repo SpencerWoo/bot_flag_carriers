@@ -11,3 +11,5 @@ Consult [Bot Master](https://github.com/SpencerWoo/bot_master) for [research gui
 - Publish evidence before review; mark completion only after accepted work merges. Record transferable findings in Bot Master with links to original evidence here. Preserve existing signing, host, baseline and privacy requirements.
 
 Python 3.10+, Git, synchronized clocks and this game's Git access are sufficient for collaboration on Mac, codex-host and spencers-dev. Game dependencies/approved compute hosts remain project-specific. Run `python3 -m unittest discover -s tests -p test_repository_coordination.py -v`. The local workflow documents setup, checkpoints, branch management, migration and recovery.
+
+Before any work on any computer, run `python3 scripts/botmaster.py startup`, then follow this repository’s local claim/run/checkpoint workflow in `coordination/README.md`. Checkpoint and verify pushed findings/code at each milestone and before handoff. Preserve dirty/active work during sync.

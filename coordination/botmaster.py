@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Repository-owned task coordination, checkpoints and guarded Git publication."""
+"""Reference for repository-owned task coordination. Python 3.10+ and Git."""
 import argparse
 import copy
 import datetime as dt
@@ -86,6 +86,53 @@ class Repo:
             return self.git("rev-parse", ref).strip()
         finally:
             self.git("update-ref", "-d", ref, check=False)
+
+    def startup(self, sync=False):
+        """Fetch before work; only fast-forward a clean canonical checkout."""
+        source = self.fetch(self.source)
+        branch = self.git("branch", "--show-current").strip()
+        if sync and branch == self.source:
+            if self.git("status", "--porcelain", "--untracked-files=no").strip():
+                raise CoordinationError("Tracked changes preserved; checkpoint them before startup sync")
+            self.git("merge", "--ff-only", source)
+        stale = []
+        for name in [".botmaster.json", "scripts/botmaster.py", "coordination/botmaster.py"]:
+            expected = self.git("show", source + ":" + name, check=False)
+            local = self.root / name
+            if expected.returncode or not local.is_file() or local.read_text() != expected.stdout:
+                stale.append(name)
+        if stale:
+            raise CoordinationError("Local workflow is stale or modified: " + ", ".join(stale) +
+                "; run startup from a clean canonical checkout, then rerun the command")
+        head, _ = self.snapshot()
+        return {"source_commit": source, "coordination_commit": head,
+                "checkout_branch": branch, "workflow_current": True}
+
+    def worker_guard(self):
+        values = [os.environ.get(name) for name in
+                  ["BOTMASTER_TASK_ID", "BOTMASTER_CLAIM_TOKEN", "BOTMASTER_GENERATION"]]
+        if not all(values):
+            raise CoordinationError("Start authorized work through local claim and run --execute")
+        key, token, generation = values
+        self.startup()
+        task = self.guard(key, token)["task"]
+        if (str(task["generation"]) != generation or not task.get("active_run") or
+                self.git("branch", "--show-current").strip() != task["work_branch"]):
+            raise CoordinationError("Worker must run in the active claim's supervised worktree")
+        return {"id": key, "generation": task["generation"], "supervised": True}
+
+    def pending_work(self, key, task, token):
+        common = Path(self.git("rev-parse", "--git-common-dir").strip())
+        if not common.is_absolute():
+            common = self.root / common
+        path = common.resolve() / "botmaster/worktrees" / (key + "-" + token[:8])
+        if not path.exists():
+            return False
+        if self.git("-C", str(path), "status", "--porcelain").strip():
+            return True
+        commit = self.git("-C", str(path), "rev-parse", "HEAD").strip()
+        checkpoint = task.get("checkpoint")
+        return commit != task["base_commit"] and (not checkpoint or commit != checkpoint["commit"])
 
     def snapshot(self):
         head = self.fetch(self.branch)
@@ -226,6 +273,12 @@ class Repo:
         return self.mutate(change, "task: claim " + key)
 
     def update(self, key, token, action, note="", evidence="", result_commit=""):
+        if action in {"release", "review"}:
+            task = self.guard(key, token)["task"]
+            if task.get("active_run"):
+                raise CoordinationError("Stop the active command before handoff")
+            if self.pending_work(key, task, token):
+                raise CoordinationError("Checkpoint and push all task changes/findings before handoff")
         # Verify the result is actually published, not merely in a local worktree.
         if action == "review":
             if not evidence or not re.fullmatch(r"[0-9a-f]{40,64}", result_commit):
@@ -246,6 +299,8 @@ class Repo:
                     raise CoordinationError("Task already started")
                 task["status"] = "running"
             elif action in {"release", "blocked", "review"}:
+                if task.get("active_run"):
+                    raise CoordinationError("Stop the active command before handoff")
                 task["status"] = {"release": "todo", "blocked": "blocked", "review": "review"}[action]
                 task["lease_until"] = None
                 task["token"] = None
@@ -499,7 +554,9 @@ def run_owned(repo, key, token, command, interval=60):
         repo.run_state(key, token, run_id, finish=True, code=code)
         repo.update(key, token, "progress", note="Command exited " + str(code) +
                     "; worktree " + str(path) + "; commit/push evidence before review")
-        return {"id": key, "exit_code": code, "worktree": str(path),
+        pending = repo.pending_work(key, repo.guard(key, token)["task"], token)
+        return {"id": key, "exit_code": 75 if pending and code == 0 else code,
+                "command_exit_code": code, "checkpoint_required": pending, "worktree": str(path),
                 "status": "running", "next": "Review requires committed, pushed evidence; otherwise release/block"}
     except BaseException:
         if child is not None:
@@ -516,7 +573,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo", default=".")
     subs = parser.add_subparsers(dest="action", required=True)
-    for name in ["init", "migrate", "list"]:
+    for name in ["init", "migrate", "list", "startup", "worker-guard"]:
         subs.add_parser(name)
     add = subs.add_parser("add", help="Queue only; never executes")
     add.add_argument("title")
@@ -574,7 +631,13 @@ def main():
     run.add_argument("--command", nargs=argparse.REMAINDER, required=True)
     args = parser.parse_args()
     repo = Repo(args.repo)
-    if args.action == "init":
+    if args.action in {"claim", "run"}:
+        repo.startup()
+    if args.action == "worker-guard":
+        result = repo.worker_guard()
+    elif args.action == "startup":
+        result = repo.startup(sync=True)
+    elif args.action == "init":
         result = repo.init()
     elif args.action == "migrate":
         result = repo.migrate()
