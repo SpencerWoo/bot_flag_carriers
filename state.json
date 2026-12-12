@@ -18,18 +18,23 @@
           "at": "2026-12-12T12:32:38.799706+00:00",
           "generation": 1,
           "owner": "codex-host:solo-g3-resume"
+        },
+        {
+          "action": "started",
+          "at": "2026-12-12T12:33:35.115223+00:00",
+          "base_commit": "d0a4295b228766890a93662a29566a138a592285"
         }
       ],
       "generation": 1,
-      "heartbeat_at": "2026-12-12T12:32:38.799665+00:00",
-      "lease_until": 1797079658.387287,
+      "heartbeat_at": "2026-12-12T12:33:35.115193+00:00",
+      "lease_until": 1797079715.1152184,
       "owner": "codex-host:solo-g3-resume",
       "resource": "qualification",
-      "status": "claimed",
+      "status": "running",
       "title": "G3 paired experiment: improve exposed flag routes",
       "token": "34853408dffc4ef7857efa1d0011739a",
       "work_branch": "work/T-89553234ca5b/34853408"
     }
   },
-  "updated_at": "2026-12-12T12:32:38.799782+00:00"
+  "updated_at": "2026-12-12T12:33:35.115229+00:00"
 }
