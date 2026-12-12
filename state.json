@@ -457,12 +457,18 @@
           "at": "2026-12-12T14:17:31.906215+00:00",
           "exit_code": 0,
           "run_id": "a2b4f0c4aabe4d229847f93ed3288c58"
+        },
+        {
+          "action": "progress",
+          "at": "2026-12-12T14:17:41.893669+00:00",
+          "generation": 1,
+          "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-a9270432140e-893af9f8; commit/push evidence before review"
         }
       ],
       "generation": 1,
-      "heartbeat_at": "2026-12-12T14:16:18.476670+00:00",
+      "heartbeat_at": "2026-12-12T14:17:41.893588+00:00",
       "last_exit_code": 0,
-      "lease_until": 1797085878.4767027,
+      "lease_until": 1797085961.8936176,
       "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-a9270432140e-893af9f8; commit/push evidence before review",
       "owner": "codex-host:solo-referee",
       "resource": "qualification",
@@ -558,5 +564,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T14:17:31.906355+00:00"
+  "updated_at": "2026-12-12T14:17:41.893682+00:00"
 }
