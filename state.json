@@ -195,6 +195,20 @@
     "T-f6891b516561": {
       "active_run": null,
       "base_commit": "f4a2067cee628c2d5ac4b6e6945b7f6c547e6e5d",
+      "checkpoint": {
+        "at": "2026-12-12T13:03:53.441444+00:00",
+        "branch": "work/T-f6891b516561/5fc3a4d0",
+        "commit": "f275040e3f23105014f7af2104eca80b2f45542b",
+        "summary": "Archive Stage a second runner for the final approach"
+      },
+      "checkpoints": [
+        {
+          "at": "2026-12-12T13:03:53.441444+00:00",
+          "branch": "work/T-f6891b516561/5fc3a4d0",
+          "commit": "f275040e3f23105014f7af2104eca80b2f45542b",
+          "summary": "Archive Stage a second runner for the final approach"
+        }
+      ],
       "created_at": "2026-12-12T12:54:54.938614+00:00",
       "dependencies": [],
       "description": "G3 f587462ab05307ae02185daf1908a6c4010afbfdd58b78594661f58508a60a63 at source f4a2067cee628c2d5ac4b6e6945b7f6c547e6e5d. Test whether staging a second runner to recover from an interception on RING improves flag delivery. One Astra/Ultra proposal with up to 48 development pairs, freeze and archive source, paired results and findings under results/resumed-g3 before independent 1,200-pair qualification for an eligible challenger.",
@@ -231,6 +245,11 @@
           "at": "2026-12-12T13:03:27.817014+00:00",
           "generation": 1,
           "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-f6891b516561-5fc3a4d0; commit/push evidence before review"
+        },
+        {
+          "action": "checkpoint",
+          "at": "2026-12-12T13:03:53.886610+00:00",
+          "commit": "f275040e3f23105014f7af2104eca80b2f45542b"
         }
       ],
       "generation": 1,
@@ -246,5 +265,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T13:03:27.817021+00:00"
+  "updated_at": "2026-12-12T13:03:53.886670+00:00"
 }
