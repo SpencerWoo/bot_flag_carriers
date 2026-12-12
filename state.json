@@ -278,6 +278,23 @@
       "token": null,
       "work_branch": "work/T-89553234ca5b/34853408"
     },
+    "T-a9270432140e": {
+      "created_at": "2026-12-12T13:15:43.776526+00:00",
+      "dependencies": [
+        "T-04ec42499c87"
+      ],
+      "description": "At source 4a013b78aea36f931ccd2ab799dc2b119c9a449d the frozen 20436f37e1938c826a0d09ac571b57b86fc910e83edd8586dc0567cf14b39920 passed the development screen against f587462ab05307ae02185daf1908a6c4010afbfdd58b78594661f58508a60a63. Use the official independent 1,200-pair seat-swapped holdout, historical anchor and existing publication gate. Record the receipt, review and merge the verified outcome. Development evidence at results/resumed-g3/T-04ec42499c87",
+      "events": [
+        {
+          "action": "queued",
+          "at": "2026-12-12T13:15:43.776552+00:00"
+        }
+      ],
+      "generation": 0,
+      "resource": "qualification",
+      "status": "todo",
+      "title": "Qualify 20436f37e193 against Master G3"
+    },
     "T-f6891b516561": {
       "active_run": null,
       "base_commit": "f4a2067cee628c2d5ac4b6e6945b7f6c547e6e5d",
@@ -365,5 +382,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T13:15:27.269517+00:00"
+  "updated_at": "2026-12-12T13:15:43.776563+00:00"
 }
