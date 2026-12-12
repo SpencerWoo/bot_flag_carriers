@@ -3,6 +3,8 @@
   "schema": 2,
   "tasks": {
     "T-89553234ca5b": {
+      "active_run": null,
+      "base_commit": "d0a4295b228766890a93662a29566a138a592285",
       "created_at": "2026-12-12T12:32:06.654894+00:00",
       "dependencies": [],
       "description": "Resume single Astra/Ultra carrier researcher from G3 f587462ab05307ae02185daf1908a6c4010afbfdd58b78594661f58508a60a63 on source d0a4295b228766890a93662a29566a138a592285. Test whether accounting for exposure or route congestion on often-reached turns improves flag delivery. One proposal, 48 paired development seeds, up to 120 minutes and existing 1200-pair qualification gate. Save frozen policy and findings under results/resumed-g3, with official passed evidence in league/qualifications. Use PR review before promotion.",
@@ -10,13 +12,24 @@
         {
           "action": "queued",
           "at": "2026-12-12T12:32:06.654939+00:00"
+        },
+        {
+          "action": "claimed",
+          "at": "2026-12-12T12:32:38.799706+00:00",
+          "generation": 1,
+          "owner": "codex-host:solo-g3-resume"
         }
       ],
-      "generation": 0,
+      "generation": 1,
+      "heartbeat_at": "2026-12-12T12:32:38.799665+00:00",
+      "lease_until": 1797079658.387287,
+      "owner": "codex-host:solo-g3-resume",
       "resource": "qualification",
-      "status": "todo",
-      "title": "G3 paired experiment: improve exposed flag routes"
+      "status": "claimed",
+      "title": "G3 paired experiment: improve exposed flag routes",
+      "token": "34853408dffc4ef7857efa1d0011739a",
+      "work_branch": "work/T-89553234ca5b/34853408"
     }
   },
-  "updated_at": "2026-12-12T12:32:06.654955+00:00"
+  "updated_at": "2026-12-12T12:32:38.799782+00:00"
 }
