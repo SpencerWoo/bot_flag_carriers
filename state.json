@@ -279,7 +279,7 @@
       "work_branch": "work/T-89553234ca5b/34853408"
     },
     "T-a9270432140e": {
-      "active_run": "1125b575f4544dafab46b7e749583281",
+      "active_run": null,
       "base_commit": "4a013b78aea36f931ccd2ab799dc2b119c9a449d",
       "created_at": "2026-12-12T13:15:43.776526+00:00",
       "dependencies": [
@@ -324,6 +324,12 @@
           "action": "command-started",
           "at": "2026-12-12T13:27:51.388083+00:00",
           "exit_code": null,
+          "run_id": "1125b575f4544dafab46b7e749583281"
+        },
+        {
+          "action": "command-finished",
+          "at": "2026-12-12T13:39:28.200572+00:00",
+          "exit_code": 143,
           "run_id": "1125b575f4544dafab46b7e749583281"
         }
       ],
@@ -426,5 +432,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T13:36:17.856044+00:00"
+  "updated_at": "2026-12-12T13:39:28.200602+00:00"
 }
