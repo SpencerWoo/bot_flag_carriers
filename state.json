@@ -222,8 +222,8 @@
         }
       ],
       "generation": 1,
-      "heartbeat_at": "2026-12-12T13:00:34.732351+00:00",
-      "lease_until": 1797081334.7325332,
+      "heartbeat_at": "2026-12-12T13:01:45.242968+00:00",
+      "lease_until": 1797081405.2432594,
       "owner": "codex-host:solo-carrier",
       "resource": "qualification",
       "status": "running",
@@ -232,5 +232,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T13:00:34.732543+00:00"
+  "updated_at": "2026-12-12T13:01:45.243268+00:00"
 }
