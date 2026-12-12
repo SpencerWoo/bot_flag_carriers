@@ -296,14 +296,19 @@
           "at": "2026-12-12T13:15:56.626012+00:00",
           "generation": 1,
           "owner": "codex-host:solo-referee"
+        },
+        {
+          "action": "started",
+          "at": "2026-12-12T13:16:11.359931+00:00",
+          "base_commit": "4a013b78aea36f931ccd2ab799dc2b119c9a449d"
         }
       ],
       "generation": 1,
-      "heartbeat_at": "2026-12-12T13:15:56.625981+00:00",
-      "lease_until": 1797082256.1789641,
+      "heartbeat_at": "2026-12-12T13:16:11.359903+00:00",
+      "lease_until": 1797082271.3599265,
       "owner": "codex-host:solo-referee",
       "resource": "qualification",
-      "status": "claimed",
+      "status": "running",
       "title": "Qualify 20436f37e193 against Master G3",
       "token": "893af9f8d9cc4541939beefade7a8add",
       "work_branch": "work/T-a9270432140e/893af9f8"
@@ -395,5 +400,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T13:15:56.626061+00:00"
+  "updated_at": "2026-12-12T13:16:11.359940+00:00"
 }
