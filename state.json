@@ -18,14 +18,19 @@
           "at": "2026-12-12T13:06:14.510943+00:00",
           "generation": 1,
           "owner": "codex-host:solo-carrier"
+        },
+        {
+          "action": "started",
+          "at": "2026-12-12T13:06:27.776536+00:00",
+          "base_commit": "7428fb72c17cab30ae082ed3ff3d12f6561bce70"
         }
       ],
       "generation": 1,
-      "heartbeat_at": "2026-12-12T13:06:14.510903+00:00",
-      "lease_until": 1797081674.1265936,
+      "heartbeat_at": "2026-12-12T13:06:27.776453+00:00",
+      "lease_until": 1797081687.776515,
       "owner": "codex-host:solo-carrier",
       "resource": "qualification",
-      "status": "claimed",
+      "status": "running",
       "title": "Diagnose G3 flag races and test an earlier intervention",
       "token": "ca0e664164554710a0689bfd73765791",
       "work_branch": "work/T-04ec42499c87/ca0e6641"
@@ -307,5 +312,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T13:06:14.511021+00:00"
+  "updated_at": "2026-12-12T13:06:27.776551+00:00"
 }
