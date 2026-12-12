@@ -1,0 +1,367 @@
+{
+  "iteration": 10,
+  "source": "f4a2067cee628c2d5ac4b6e6945b7f6c547e6e5d",
+  "parent": "f587462ab05307ae02185daf1908a6c4010afbfdd58b78594661f58508a60a63",
+  "candidate": "89d9b93ff0c8a99d70490e18c438c9104cf588984edc468b1d79183a3c3c0c55",
+  "theory": "A route-clearing move can buy a second attempt at delivery without costing the Marshal a racing turn. I predict that favoring clearances that leave a piece able to pick up on RING, then accepting a cannon exchange when that piece can survive to deliver, will increase deliveries within two own turns of a RING artillery loss and improve matched-seed win rate against G3. The opening prediction is that more Marshals will first enter RING with a legal pickup available after the shot.",
+  "model": "gpt-6.2-astra",
+  "effort": "ultra",
+  "status": "rejected",
+  "total": 48,
+  "overall": {
+    "wins": 38,
+    "masterWins": 38,
+    "games": 96,
+    "edge": 0
+  },
+  "three": {
+    "wins": 21,
+    "masterWins": 21,
+    "games": 48,
+    "edge": 0
+  },
+  "four": {
+    "wins": 17,
+    "masterWins": 17,
+    "games": 48,
+    "edge": 0
+  },
+  "rows": [
+    {
+      "index": 0,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 68
+    },
+    {
+      "index": 1,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 100
+    },
+    {
+      "index": 2,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 110
+    },
+    {
+      "index": 3,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 330
+    },
+    {
+      "index": 4,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 85
+    },
+    {
+      "index": 5,
+      "mode": 4,
+      "wins": 0,
+      "losses": 0,
+      "plies": 634
+    },
+    {
+      "index": 6,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 126
+    },
+    {
+      "index": 7,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 148
+    },
+    {
+      "index": 8,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 74
+    },
+    {
+      "index": 9,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 162
+    },
+    {
+      "index": 10,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 70
+    },
+    {
+      "index": 11,
+      "mode": 4,
+      "wins": 0,
+      "losses": 0,
+      "plies": 2408
+    },
+    {
+      "index": 12,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 62
+    },
+    {
+      "index": 13,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 206
+    },
+    {
+      "index": 14,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 176
+    },
+    {
+      "index": 15,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 400
+    },
+    {
+      "index": 16,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 70
+    },
+    {
+      "index": 17,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 170
+    },
+    {
+      "index": 18,
+      "mode": 3,
+      "wins": 0,
+      "losses": 0,
+      "plies": 72
+    },
+    {
+      "index": 19,
+      "mode": 4,
+      "wins": 0,
+      "losses": 0,
+      "plies": 162
+    },
+    {
+      "index": 20,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 190
+    },
+    {
+      "index": 21,
+      "mode": 4,
+      "wins": 0,
+      "losses": 0,
+      "plies": 106
+    },
+    {
+      "index": 22,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 70
+    },
+    {
+      "index": 23,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 232
+    },
+    {
+      "index": 24,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 64
+    },
+    {
+      "index": 25,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 82
+    },
+    {
+      "index": 26,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 74
+    },
+    {
+      "index": 27,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 102
+    },
+    {
+      "index": 28,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 64
+    },
+    {
+      "index": 29,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 98
+    },
+    {
+      "index": 30,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 116
+    },
+    {
+      "index": 31,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 956
+    },
+    {
+      "index": 32,
+      "mode": 3,
+      "wins": 0,
+      "losses": 0,
+      "plies": 64
+    },
+    {
+      "index": 33,
+      "mode": 4,
+      "wins": 0,
+      "losses": 0,
+      "plies": 82
+    },
+    {
+      "index": 34,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 72
+    },
+    {
+      "index": 35,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 634
+    },
+    {
+      "index": 36,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 70
+    },
+    {
+      "index": 37,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 82
+    },
+    {
+      "index": 38,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 62
+    },
+    {
+      "index": 39,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 130
+    },
+    {
+      "index": 40,
+      "mode": 3,
+      "wins": 0,
+      "losses": 0,
+      "plies": 62
+    },
+    {
+      "index": 41,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 154
+    },
+    {
+      "index": 42,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 110
+    },
+    {
+      "index": 43,
+      "mode": 4,
+      "wins": 0,
+      "losses": 0,
+      "plies": 494
+    },
+    {
+      "index": 44,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 438
+    },
+    {
+      "index": 45,
+      "mode": 4,
+      "wins": 0,
+      "losses": 0,
+      "plies": 286
+    },
+    {
+      "index": 46,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 70
+    },
+    {
+      "index": 47,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 352
+    }
+  ]
+}
