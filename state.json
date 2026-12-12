@@ -279,7 +279,7 @@
       "work_branch": "work/T-89553234ca5b/34853408"
     },
     "T-a9270432140e": {
-      "active_run": "772455a8e0bd42a097232fce87bea7fb",
+      "active_run": null,
       "base_commit": "4a013b78aea36f931ccd2ab799dc2b119c9a449d",
       "created_at": "2026-12-12T13:15:43.776526+00:00",
       "dependencies": [
@@ -307,10 +307,17 @@
           "at": "2026-12-12T13:16:32.887128+00:00",
           "exit_code": null,
           "run_id": "772455a8e0bd42a097232fce87bea7fb"
+        },
+        {
+          "action": "command-finished",
+          "at": "2026-12-12T13:27:05.758743+00:00",
+          "exit_code": 143,
+          "run_id": "772455a8e0bd42a097232fce87bea7fb"
         }
       ],
       "generation": 1,
       "heartbeat_at": "2026-12-12T13:22:27.956823+00:00",
+      "last_exit_code": 143,
       "lease_until": 1797082647.9568558,
       "owner": "codex-host:solo-referee",
       "resource": "qualification",
@@ -406,5 +413,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T13:22:27.956860+00:00"
+  "updated_at": "2026-12-12T13:27:05.758824+00:00"
 }
