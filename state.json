@@ -279,7 +279,7 @@
       "work_branch": "work/T-89553234ca5b/34853408"
     },
     "T-a9270432140e": {
-      "active_run": null,
+      "active_run": "dd49ce110bab4fa4968342ba9b3ed521",
       "base_commit": "4a013b78aea36f931ccd2ab799dc2b119c9a449d",
       "created_at": "2026-12-12T13:15:43.776526+00:00",
       "dependencies": [
@@ -409,6 +409,12 @@
           "at": "2026-12-12T14:09:40.713078+00:00",
           "generation": 1,
           "note": "Execution host ended the command after 1145 paired deals. Confirmed referee and old supervisor exited. Resume the same frozen trial and its saved pairs."
+        },
+        {
+          "action": "command-started",
+          "at": "2026-12-12T14:10:07.311430+00:00",
+          "exit_code": null,
+          "run_id": "dd49ce110bab4fa4968342ba9b3ed521"
         }
       ],
       "generation": 1,
@@ -510,5 +516,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T14:09:53.827350+00:00"
+  "updated_at": "2026-12-12T14:10:07.311465+00:00"
 }
