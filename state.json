@@ -279,7 +279,7 @@
       "work_branch": "work/T-89553234ca5b/34853408"
     },
     "T-a9270432140e": {
-      "active_run": null,
+      "active_run": "a2b4f0c4aabe4d229847f93ed3288c58",
       "base_commit": "4a013b78aea36f931ccd2ab799dc2b119c9a449d",
       "created_at": "2026-12-12T13:15:43.776526+00:00",
       "dependencies": [
@@ -445,6 +445,12 @@
           "at": "2026-12-12T14:15:56.343758+00:00",
           "generation": 1,
           "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-a9270432140e-893af9f8; commit/push evidence before review"
+        },
+        {
+          "action": "command-started",
+          "at": "2026-12-12T14:16:30.280376+00:00",
+          "exit_code": null,
+          "run_id": "a2b4f0c4aabe4d229847f93ed3288c58"
         }
       ],
       "generation": 1,
@@ -546,5 +552,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T14:16:18.476710+00:00"
+  "updated_at": "2026-12-12T14:16:30.280848+00:00"
 }
