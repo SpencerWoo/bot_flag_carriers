@@ -3,7 +3,7 @@
   "schema": 2,
   "tasks": {
     "T-7f166911e65e": {
-      "active_run": "a21edfc091b44e13825ee89be72d371d",
+      "active_run": null,
       "base_commit": "d2865fa3e8c8874e8076e4ac6ac849aa89e528cf",
       "created_at": "2026-12-12T12:42:17.212431+00:00",
       "dependencies": [],
@@ -29,10 +29,17 @@
           "at": "2026-12-12T12:43:01.130914+00:00",
           "exit_code": null,
           "run_id": "a21edfc091b44e13825ee89be72d371d"
+        },
+        {
+          "action": "command-finished",
+          "at": "2026-12-12T12:49:26.083430+00:00",
+          "exit_code": 0,
+          "run_id": "a21edfc091b44e13825ee89be72d371d"
         }
       ],
       "generation": 1,
       "heartbeat_at": "2026-12-12T12:48:55.048937+00:00",
+      "last_exit_code": 0,
       "lease_until": 1797080635.0489604,
       "owner": "codex-host:solo-g3-resume",
       "resource": "qualification",
@@ -128,5 +135,5 @@
       "work_branch": "work/T-89553234ca5b/34853408"
     }
   },
-  "updated_at": "2026-12-12T12:48:55.048965+00:00"
+  "updated_at": "2026-12-12T12:49:26.083571+00:00"
 }
