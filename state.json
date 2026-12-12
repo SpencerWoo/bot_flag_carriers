@@ -5,6 +5,20 @@
     "T-04ec42499c87": {
       "active_run": null,
       "base_commit": "7428fb72c17cab30ae082ed3ff3d12f6561bce70",
+      "checkpoint": {
+        "at": "2026-12-12T13:14:33.096889+00:00",
+        "branch": "work/T-04ec42499c87/ca0e6641",
+        "commit": "408c4b710b031e32bb39fb77643b26d68b01a8a5",
+        "summary": "Archive Diagnose G3 flag races and test an earlier intervention"
+      },
+      "checkpoints": [
+        {
+          "at": "2026-12-12T13:14:33.096889+00:00",
+          "branch": "work/T-04ec42499c87/ca0e6641",
+          "commit": "408c4b710b031e32bb39fb77643b26d68b01a8a5",
+          "summary": "Archive Diagnose G3 flag races and test an earlier intervention"
+        }
+      ],
       "created_at": "2026-12-12T13:05:59.439298+00:00",
       "dependencies": [],
       "description": "G3 f587462ab05307ae02185daf1908a6c4010afbfdd58b78594661f58508a60a63 at source 7428fb72c17cab30ae082ed3ff3d12f6561bce70. Replay 24 fresh public-development pairs of G3 against itself, measure where flag races turn, then have the sole Astra/Ultra researcher test an evidence-directed intervention in up to 48 development pairs. Archive diagnosis and per-pair results under results/resumed-g3. Independently qualify any eligible frozen candidate.",
@@ -41,6 +55,11 @@
           "at": "2026-12-12T13:14:05.838389+00:00",
           "generation": 1,
           "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-04ec42499c87-ca0e6641; commit/push evidence before review"
+        },
+        {
+          "action": "checkpoint",
+          "at": "2026-12-12T13:14:33.489949+00:00",
+          "commit": "408c4b710b031e32bb39fb77643b26d68b01a8a5"
         }
       ],
       "generation": 1,
@@ -332,5 +351,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T13:14:05.838397+00:00"
+  "updated_at": "2026-12-12T13:14:33.489979+00:00"
 }
