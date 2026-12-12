@@ -208,18 +208,23 @@
           "at": "2026-12-12T12:55:12.603165+00:00",
           "generation": 1,
           "owner": "codex-host:solo-carrier"
+        },
+        {
+          "action": "started",
+          "at": "2026-12-12T12:55:27.612686+00:00",
+          "base_commit": "f4a2067cee628c2d5ac4b6e6945b7f6c547e6e5d"
         }
       ],
       "generation": 1,
-      "heartbeat_at": "2026-12-12T12:55:12.603124+00:00",
-      "lease_until": 1797081011.6085367,
+      "heartbeat_at": "2026-12-12T12:55:27.612594+00:00",
+      "lease_until": 1797081027.6126752,
       "owner": "codex-host:solo-carrier",
       "resource": "qualification",
-      "status": "claimed",
+      "status": "running",
       "title": "Stage a second runner for the final approach",
       "token": "5fc3a4d0954140e7889f28b9170d712b",
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T12:55:12.603252+00:00"
+  "updated_at": "2026-12-12T12:55:27.612699+00:00"
 }
