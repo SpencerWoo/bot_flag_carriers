@@ -485,9 +485,9 @@
         }
       ],
       "generation": 1,
-      "heartbeat_at": "2026-12-12T14:17:41.893588+00:00",
+      "heartbeat_at": "2026-12-12T14:19:27.470368+00:00",
       "last_exit_code": 0,
-      "lease_until": 1797085961.8936176,
+      "lease_until": 1797086067.470405,
       "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-a9270432140e-893af9f8; commit/push evidence before review",
       "owner": "codex-host:solo-referee",
       "resource": "qualification",
@@ -583,5 +583,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T14:18:08.750909+00:00"
+  "updated_at": "2026-12-12T14:19:27.470415+00:00"
 }
