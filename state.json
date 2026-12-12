@@ -439,13 +439,19 @@
           "at": "2026-12-12T14:15:44.438965+00:00",
           "exit_code": 0,
           "run_id": "2701b6f118ac496584902afa7cd63a92"
+        },
+        {
+          "action": "progress",
+          "at": "2026-12-12T14:15:56.343758+00:00",
+          "generation": 1,
+          "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-a9270432140e-893af9f8; commit/push evidence before review"
         }
       ],
       "generation": 1,
-      "heartbeat_at": "2026-12-12T14:14:38.107949+00:00",
+      "heartbeat_at": "2026-12-12T14:15:56.343720+00:00",
       "last_exit_code": 0,
-      "lease_until": 1797085778.1079955,
-      "note": "Execution host ended the command after 1147 paired deals. Confirmed referee and old supervisor exited. Resume the same frozen trial and its saved pairs.",
+      "lease_until": 1797085856.3437529,
+      "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-a9270432140e-893af9f8; commit/push evidence before review",
       "owner": "codex-host:solo-referee",
       "resource": "qualification",
       "status": "running",
@@ -540,5 +546,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T14:15:44.439027+00:00"
+  "updated_at": "2026-12-12T14:15:56.343767+00:00"
 }
