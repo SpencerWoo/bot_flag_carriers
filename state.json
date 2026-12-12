@@ -279,6 +279,8 @@
       "work_branch": "work/T-89553234ca5b/34853408"
     },
     "T-a9270432140e": {
+      "active_run": null,
+      "base_commit": "4a013b78aea36f931ccd2ab799dc2b119c9a449d",
       "created_at": "2026-12-12T13:15:43.776526+00:00",
       "dependencies": [
         "T-04ec42499c87"
@@ -288,12 +290,23 @@
         {
           "action": "queued",
           "at": "2026-12-12T13:15:43.776552+00:00"
+        },
+        {
+          "action": "claimed",
+          "at": "2026-12-12T13:15:56.626012+00:00",
+          "generation": 1,
+          "owner": "codex-host:solo-referee"
         }
       ],
-      "generation": 0,
+      "generation": 1,
+      "heartbeat_at": "2026-12-12T13:15:56.625981+00:00",
+      "lease_until": 1797082256.1789641,
+      "owner": "codex-host:solo-referee",
       "resource": "qualification",
-      "status": "todo",
-      "title": "Qualify 20436f37e193 against Master G3"
+      "status": "claimed",
+      "title": "Qualify 20436f37e193 against Master G3",
+      "token": "893af9f8d9cc4541939beefade7a8add",
+      "work_branch": "work/T-a9270432140e/893af9f8"
     },
     "T-f6891b516561": {
       "active_run": null,
@@ -382,5 +395,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T13:15:43.776563+00:00"
+  "updated_at": "2026-12-12T13:15:56.626061+00:00"
 }
