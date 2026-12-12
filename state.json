@@ -193,6 +193,8 @@
       "work_branch": "work/T-89553234ca5b/34853408"
     },
     "T-f6891b516561": {
+      "active_run": null,
+      "base_commit": "f4a2067cee628c2d5ac4b6e6945b7f6c547e6e5d",
       "created_at": "2026-12-12T12:54:54.938614+00:00",
       "dependencies": [],
       "description": "G3 f587462ab05307ae02185daf1908a6c4010afbfdd58b78594661f58508a60a63 at source f4a2067cee628c2d5ac4b6e6945b7f6c547e6e5d. Test whether staging a second runner to recover from an interception on RING improves flag delivery. One Astra/Ultra proposal with up to 48 development pairs, freeze and archive source, paired results and findings under results/resumed-g3 before independent 1,200-pair qualification for an eligible challenger.",
@@ -200,13 +202,24 @@
         {
           "action": "queued",
           "at": "2026-12-12T12:54:54.938675+00:00"
+        },
+        {
+          "action": "claimed",
+          "at": "2026-12-12T12:55:12.603165+00:00",
+          "generation": 1,
+          "owner": "codex-host:solo-carrier"
         }
       ],
-      "generation": 0,
+      "generation": 1,
+      "heartbeat_at": "2026-12-12T12:55:12.603124+00:00",
+      "lease_until": 1797081011.6085367,
+      "owner": "codex-host:solo-carrier",
       "resource": "qualification",
-      "status": "todo",
-      "title": "Stage a second runner for the final approach"
+      "status": "claimed",
+      "title": "Stage a second runner for the final approach",
+      "token": "5fc3a4d0954140e7889f28b9170d712b",
+      "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T12:54:54.938688+00:00"
+  "updated_at": "2026-12-12T12:55:12.603252+00:00"
 }
