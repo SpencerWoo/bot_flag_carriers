@@ -1,0 +1,367 @@
+{
+  "iteration": 11,
+  "source": "7428fb72c17cab30ae082ed3ff3d12f6561bce70",
+  "parent": "f587462ab05307ae02185daf1908a6c4010afbfdd58b78594661f58508a60a63",
+  "candidate": "20436f37e1938c826a0d09ac571b57b86fc910e83edd8586dc0567cf14b39920",
+  "theory": "I predict that opening a lane through friendly pieces will save racing turns before RING. In the 25 nonwins, G3 still held its flag at the finish 18 times, reached RING only five times, and declined only 24 of 168 available open advances. The diagnosis did not count friendly jams separately. The concrete mechanism is in G3’s clearance loop. It requires the mover to start on its selected route and finish off it, so it cannot deliberately move an off-route ally to make room for a trapped blocker. My change works backward from a safe, friendly-occupied forward square to find a legal move that starts clearing it in at most three moves. It favors lanes with a further open advance and takes the planned square once clear. On paired seeds, I predict more carrier advances within four own turns of the first qualifying jam, more first arrivals at RING, and more flag wins against G3.",
+  "model": "gpt-6.2-astra",
+  "effort": "ultra",
+  "status": "submitted",
+  "total": 48,
+  "overall": {
+    "wins": 50,
+    "masterWins": 29,
+    "games": 96,
+    "edge": 0.21875
+  },
+  "three": {
+    "wins": 30,
+    "masterWins": 14,
+    "games": 48,
+    "edge": 0.3333333333333333
+  },
+  "four": {
+    "wins": 20,
+    "masterWins": 15,
+    "games": 48,
+    "edge": 0.10416666666666667
+  },
+  "rows": [
+    {
+      "index": 0,
+      "mode": 3,
+      "wins": 0,
+      "losses": 2,
+      "plies": 323
+    },
+    {
+      "index": 1,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 350
+    },
+    {
+      "index": 2,
+      "mode": 3,
+      "wins": 0,
+      "losses": 1,
+      "plies": 129
+    },
+    {
+      "index": 3,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 304
+    },
+    {
+      "index": 4,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 64
+    },
+    {
+      "index": 5,
+      "mode": 4,
+      "wins": 1,
+      "losses": 0,
+      "plies": 520
+    },
+    {
+      "index": 6,
+      "mode": 3,
+      "wins": 2,
+      "losses": 0,
+      "plies": 69
+    },
+    {
+      "index": 7,
+      "mode": 4,
+      "wins": 0,
+      "losses": 0,
+      "plies": 838
+    },
+    {
+      "index": 8,
+      "mode": 3,
+      "wins": 0,
+      "losses": 1,
+      "plies": 167
+    },
+    {
+      "index": 9,
+      "mode": 4,
+      "wins": 0,
+      "losses": 0,
+      "plies": 82
+    },
+    {
+      "index": 10,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 64
+    },
+    {
+      "index": 11,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 492
+    },
+    {
+      "index": 12,
+      "mode": 3,
+      "wins": 2,
+      "losses": 0,
+      "plies": 279
+    },
+    {
+      "index": 13,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 90
+    },
+    {
+      "index": 14,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 1140
+    },
+    {
+      "index": 15,
+      "mode": 4,
+      "wins": 1,
+      "losses": 0,
+      "plies": 819
+    },
+    {
+      "index": 16,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 64
+    },
+    {
+      "index": 17,
+      "mode": 4,
+      "wins": 1,
+      "losses": 0,
+      "plies": 229
+    },
+    {
+      "index": 18,
+      "mode": 3,
+      "wins": 2,
+      "losses": 0,
+      "plies": 69
+    },
+    {
+      "index": 19,
+      "mode": 4,
+      "wins": 0,
+      "losses": 0,
+      "plies": 651
+    },
+    {
+      "index": 20,
+      "mode": 3,
+      "wins": 1,
+      "losses": 0,
+      "plies": 350
+    },
+    {
+      "index": 21,
+      "mode": 4,
+      "wins": 0,
+      "losses": 2,
+      "plies": 94
+    },
+    {
+      "index": 22,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 115
+    },
+    {
+      "index": 23,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 164
+    },
+    {
+      "index": 24,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 62
+    },
+    {
+      "index": 25,
+      "mode": 4,
+      "wins": 1,
+      "losses": 0,
+      "plies": 891
+    },
+    {
+      "index": 26,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 116
+    },
+    {
+      "index": 27,
+      "mode": 4,
+      "wins": 2,
+      "losses": 0,
+      "plies": 600
+    },
+    {
+      "index": 28,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 955
+    },
+    {
+      "index": 29,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 98
+    },
+    {
+      "index": 30,
+      "mode": 3,
+      "wins": 2,
+      "losses": 0,
+      "plies": 136
+    },
+    {
+      "index": 31,
+      "mode": 4,
+      "wins": 0,
+      "losses": 0,
+      "plies": 304
+    },
+    {
+      "index": 32,
+      "mode": 3,
+      "wins": 1,
+      "losses": 0,
+      "plies": 365
+    },
+    {
+      "index": 33,
+      "mode": 4,
+      "wins": 1,
+      "losses": 0,
+      "plies": 199
+    },
+    {
+      "index": 34,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 64
+    },
+    {
+      "index": 35,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 86
+    },
+    {
+      "index": 36,
+      "mode": 3,
+      "wins": 2,
+      "losses": 0,
+      "plies": 69
+    },
+    {
+      "index": 37,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 137
+    },
+    {
+      "index": 38,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 102
+    },
+    {
+      "index": 39,
+      "mode": 4,
+      "wins": 0,
+      "losses": 2,
+      "plies": 1234
+    },
+    {
+      "index": 40,
+      "mode": 3,
+      "wins": 2,
+      "losses": 0,
+      "plies": 98
+    },
+    {
+      "index": 41,
+      "mode": 4,
+      "wins": 2,
+      "losses": 0,
+      "plies": 109
+    },
+    {
+      "index": 42,
+      "mode": 3,
+      "wins": 2,
+      "losses": 0,
+      "plies": 102
+    },
+    {
+      "index": 43,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 96
+    },
+    {
+      "index": 44,
+      "mode": 3,
+      "wins": 2,
+      "losses": 0,
+      "plies": 104
+    },
+    {
+      "index": 45,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 157
+    },
+    {
+      "index": 46,
+      "mode": 3,
+      "wins": 2,
+      "losses": 0,
+      "plies": 71
+    },
+    {
+      "index": 47,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 114
+    }
+  ]
+}
