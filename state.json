@@ -53,12 +53,18 @@
           "at": "2026-12-12T12:52:20.243722+00:00",
           "exit_code": 0,
           "run_id": "c73ec54674f6431093efc7bf5d112187"
+        },
+        {
+          "action": "progress",
+          "at": "2026-12-12T12:52:31.666806+00:00",
+          "generation": 1,
+          "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-7f166911e65e-f413314e; commit/push evidence before review"
         }
       ],
       "generation": 1,
-      "heartbeat_at": "2026-12-12T12:51:51.755387+00:00",
+      "heartbeat_at": "2026-12-12T12:52:31.666776+00:00",
       "last_exit_code": 0,
-      "lease_until": 1797080811.7554178,
+      "lease_until": 1797080851.666802,
       "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-7f166911e65e-f413314e; commit/push evidence before review",
       "owner": "codex-host:solo-g3-resume",
       "resource": "qualification",
@@ -154,5 +160,5 @@
       "work_branch": "work/T-89553234ca5b/34853408"
     }
   },
-  "updated_at": "2026-12-12T12:52:20.243746+00:00"
+  "updated_at": "2026-12-12T12:52:31.666814+00:00"
 }
