@@ -19,6 +19,7 @@
           "summary": "Record the rejected G3 route-exposure experiment"
         }
       ],
+      "completion_evidence": "Rejected development experiment, fully archived and merged in https://github.com/SpencerWoo/bot_flag_carriers/pull/3",
       "created_at": "2026-12-12T12:32:06.654894+00:00",
       "dependencies": [],
       "description": "Resume single Astra/Ultra carrier researcher from G3 f587462ab05307ae02185daf1908a6c4010afbfdd58b78594661f58508a60a63 on source d0a4295b228766890a93662a29566a138a592285. Test whether accounting for exposure or route congestion on often-reached turns improves flag delivery. One proposal, 48 paired development seeds, up to 120 minutes and existing 1200-pair qualification gate. Save frozen policy and findings under results/resumed-g3, with official passed evidence in league/qualifications. Use PR review before promotion.",
@@ -66,6 +67,11 @@
           "at": "2026-12-12T12:40:59.175343+00:00",
           "generation": 1,
           "note": ""
+        },
+        {
+          "action": "done",
+          "at": "2026-12-12T12:41:38.962051+00:00",
+          "evidence": "Rejected development experiment, fully archived and merged in https://github.com/SpencerWoo/bot_flag_carriers/pull/3"
         }
       ],
       "evidence": "https://github.com/SpencerWoo/bot_flag_carriers/pull/3; 7 challenger wins versus 14 G3 wins on 12 mirrored pairs; early rejection.",
@@ -77,11 +83,11 @@
       "owner": "codex-host:solo-g3-resume",
       "resource": "qualification",
       "result_commit": "6bba5bb71e7da07061808b7c5de0858a59e7ad53",
-      "status": "review",
+      "status": "done",
       "title": "G3 paired experiment: improve exposed flag routes",
       "token": null,
       "work_branch": "work/T-89553234ca5b/34853408"
     }
   },
-  "updated_at": "2026-12-12T12:40:59.175354+00:00"
+  "updated_at": "2026-12-12T12:41:38.962083+00:00"
 }
