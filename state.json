@@ -78,18 +78,26 @@
           "action": "checkpoint",
           "at": "2026-12-12T12:53:26.809566+00:00",
           "commit": "40369d900d15d129c28b5e30574f02d8ea426996"
+        },
+        {
+          "action": "review",
+          "at": "2026-12-12T12:53:44.942979+00:00",
+          "generation": 1,
+          "note": ""
         }
       ],
+      "evidence": "https://github.com/SpencerWoo/bot_flag_carriers/pull/4 and results/resumed-g3/T-7f166911e65e/development.json",
       "generation": 1,
-      "heartbeat_at": "2026-12-12T12:52:31.666776+00:00",
+      "heartbeat_at": "2026-12-12T12:53:44.942931+00:00",
       "last_exit_code": 0,
-      "lease_until": 1797080851.666802,
+      "lease_until": null,
       "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-7f166911e65e-f413314e; commit/push evidence before review",
       "owner": "codex-host:solo-g3-resume",
       "resource": "qualification",
-      "status": "running",
+      "result_commit": "40369d900d15d129c28b5e30574f02d8ea426996",
+      "status": "review",
       "title": "Distinguish replacement flag carriers from original Marshals",
-      "token": "f413314ebace4ea7be9a0c574acdc767",
+      "token": null,
       "work_branch": "work/T-7f166911e65e/f413314e"
     },
     "T-89553234ca5b": {
@@ -179,5 +187,5 @@
       "work_branch": "work/T-89553234ca5b/34853408"
     }
   },
-  "updated_at": "2026-12-12T12:53:26.809596+00:00"
+  "updated_at": "2026-12-12T12:53:44.942989+00:00"
 }
