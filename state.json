@@ -281,6 +281,20 @@
     "T-a9270432140e": {
       "active_run": null,
       "base_commit": "4a013b78aea36f931ccd2ab799dc2b119c9a449d",
+      "checkpoint": {
+        "at": "2026-12-12T14:18:08.375011+00:00",
+        "branch": "work/T-a9270432140e/893af9f8",
+        "commit": "98bad634764a5ad2814a988af583a71c321c25f9",
+        "summary": "Promote Flag Carriers Master to G4"
+      },
+      "checkpoints": [
+        {
+          "at": "2026-12-12T14:18:08.375011+00:00",
+          "branch": "work/T-a9270432140e/893af9f8",
+          "commit": "98bad634764a5ad2814a988af583a71c321c25f9",
+          "summary": "Promote Flag Carriers Master to G4"
+        }
+      ],
       "created_at": "2026-12-12T13:15:43.776526+00:00",
       "dependencies": [
         "T-04ec42499c87"
@@ -463,6 +477,11 @@
           "at": "2026-12-12T14:17:41.893669+00:00",
           "generation": 1,
           "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-a9270432140e-893af9f8; commit/push evidence before review"
+        },
+        {
+          "action": "checkpoint",
+          "at": "2026-12-12T14:18:08.750884+00:00",
+          "commit": "98bad634764a5ad2814a988af583a71c321c25f9"
         }
       ],
       "generation": 1,
@@ -564,5 +583,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T14:17:41.893682+00:00"
+  "updated_at": "2026-12-12T14:18:08.750909+00:00"
 }
