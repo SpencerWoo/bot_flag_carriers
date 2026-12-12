@@ -394,9 +394,9 @@
         }
       ],
       "generation": 1,
-      "heartbeat_at": "2026-12-12T14:06:45.989324+00:00",
+      "heartbeat_at": "2026-12-12T14:06:58.150673+00:00",
       "last_exit_code": 143,
-      "lease_until": 1797085305.9893534,
+      "lease_until": 1797085318.1506977,
       "note": "Execution host ended the command after 1108 paired deals. Confirmed referee and old supervisor exited. Resume the same frozen trial and its saved pairs.",
       "owner": "codex-host:solo-referee",
       "resource": "qualification",
@@ -492,5 +492,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T14:06:45.989367+00:00"
+  "updated_at": "2026-12-12T14:06:58.150705+00:00"
 }
