@@ -60,18 +60,26 @@
           "action": "checkpoint",
           "at": "2026-12-12T13:14:33.489949+00:00",
           "commit": "408c4b710b031e32bb39fb77643b26d68b01a8a5"
+        },
+        {
+          "action": "review",
+          "at": "2026-12-12T13:14:53.072937+00:00",
+          "generation": 1,
+          "note": ""
         }
       ],
+      "evidence": "https://github.com/SpencerWoo/bot_flag_carriers/pull/6 and results/resumed-g3/T-04ec42499c87/development.json",
       "generation": 1,
-      "heartbeat_at": "2026-12-12T13:14:05.838357+00:00",
+      "heartbeat_at": "2026-12-12T13:14:53.072896+00:00",
       "last_exit_code": 0,
-      "lease_until": 1797082145.8383849,
+      "lease_until": null,
       "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-04ec42499c87-ca0e6641; commit/push evidence before review",
       "owner": "codex-host:solo-carrier",
       "resource": "qualification",
-      "status": "running",
+      "result_commit": "408c4b710b031e32bb39fb77643b26d68b01a8a5",
+      "status": "review",
       "title": "Diagnose G3 flag races and test an earlier intervention",
-      "token": "ca0e664164554710a0689bfd73765791",
+      "token": null,
       "work_branch": "work/T-04ec42499c87/ca0e6641"
     },
     "T-7f166911e65e": {
@@ -351,5 +359,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T13:14:33.489979+00:00"
+  "updated_at": "2026-12-12T13:14:53.072948+00:00"
 }
