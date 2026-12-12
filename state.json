@@ -44,9 +44,9 @@
         }
       ],
       "generation": 1,
-      "heartbeat_at": "2026-12-12T12:49:39.105124+00:00",
+      "heartbeat_at": "2026-12-12T12:50:26.740952+00:00",
       "last_exit_code": 0,
-      "lease_until": 1797080679.105152,
+      "lease_until": 1797080726.7409859,
       "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-7f166911e65e-f413314e; commit/push evidence before review",
       "owner": "codex-host:solo-g3-resume",
       "resource": "qualification",
@@ -142,5 +142,5 @@
       "work_branch": "work/T-89553234ca5b/34853408"
     }
   },
-  "updated_at": "2026-12-12T12:49:39.105167+00:00"
+  "updated_at": "2026-12-12T12:50:26.740994+00:00"
 }
