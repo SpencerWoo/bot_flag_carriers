@@ -18,14 +18,19 @@
           "at": "2026-12-12T12:42:27.760027+00:00",
           "generation": 1,
           "owner": "codex-host:solo-g3-resume"
+        },
+        {
+          "action": "started",
+          "at": "2026-12-12T12:42:39.636107+00:00",
+          "base_commit": "d2865fa3e8c8874e8076e4ac6ac849aa89e528cf"
         }
       ],
       "generation": 1,
-      "heartbeat_at": "2026-12-12T12:42:27.759996+00:00",
-      "lease_until": 1797080247.402065,
+      "heartbeat_at": "2026-12-12T12:42:39.636078+00:00",
+      "lease_until": 1797080259.636103,
       "owner": "codex-host:solo-g3-resume",
       "resource": "qualification",
-      "status": "claimed",
+      "status": "running",
       "title": "Distinguish replacement flag carriers from original Marshals",
       "token": "f413314ebace4ea7be9a0c574acdc767",
       "work_branch": "work/T-7f166911e65e/f413314e"
@@ -117,5 +122,5 @@
       "work_branch": "work/T-89553234ca5b/34853408"
     }
   },
-  "updated_at": "2026-12-12T12:42:27.760105+00:00"
+  "updated_at": "2026-12-12T12:42:39.636113+00:00"
 }
