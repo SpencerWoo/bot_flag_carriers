@@ -3,7 +3,7 @@
   "schema": 2,
   "tasks": {
     "T-04ec42499c87": {
-      "active_run": null,
+      "active_run": "68c5d652dba746baa7a84126506ec407",
       "base_commit": "7428fb72c17cab30ae082ed3ff3d12f6561bce70",
       "created_at": "2026-12-12T13:05:59.439298+00:00",
       "dependencies": [],
@@ -23,6 +23,12 @@
           "action": "started",
           "at": "2026-12-12T13:06:27.776536+00:00",
           "base_commit": "7428fb72c17cab30ae082ed3ff3d12f6561bce70"
+        },
+        {
+          "action": "command-started",
+          "at": "2026-12-12T13:06:48.938613+00:00",
+          "exit_code": null,
+          "run_id": "68c5d652dba746baa7a84126506ec407"
         }
       ],
       "generation": 1,
@@ -312,5 +318,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T13:06:38.041515+00:00"
+  "updated_at": "2026-12-12T13:06:48.938682+00:00"
 }
