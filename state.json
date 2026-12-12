@@ -310,8 +310,8 @@
         }
       ],
       "generation": 1,
-      "heartbeat_at": "2026-12-12T13:17:44.549713+00:00",
-      "lease_until": 1797082364.5497546,
+      "heartbeat_at": "2026-12-12T13:19:43.841221+00:00",
+      "lease_until": 1797082483.841253,
       "owner": "codex-host:solo-referee",
       "resource": "qualification",
       "status": "running",
@@ -406,5 +406,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T13:17:44.549760+00:00"
+  "updated_at": "2026-12-12T13:19:43.841257+00:00"
 }
