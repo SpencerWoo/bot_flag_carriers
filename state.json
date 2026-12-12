@@ -32,8 +32,8 @@
         }
       ],
       "generation": 1,
-      "heartbeat_at": "2026-12-12T12:42:50.828902+00:00",
-      "lease_until": 1797080270.8289232,
+      "heartbeat_at": "2026-12-12T12:44:13.137784+00:00",
+      "lease_until": 1797080353.137804,
       "owner": "codex-host:solo-g3-resume",
       "resource": "qualification",
       "status": "running",
@@ -128,5 +128,5 @@
       "work_branch": "work/T-89553234ca5b/34853408"
     }
   },
-  "updated_at": "2026-12-12T12:43:01.130937+00:00"
+  "updated_at": "2026-12-12T12:44:13.137808+00:00"
 }
