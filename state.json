@@ -250,20 +250,28 @@
           "action": "checkpoint",
           "at": "2026-12-12T13:03:53.886610+00:00",
           "commit": "f275040e3f23105014f7af2104eca80b2f45542b"
+        },
+        {
+          "action": "review",
+          "at": "2026-12-12T13:04:13.529177+00:00",
+          "generation": 1,
+          "note": ""
         }
       ],
+      "evidence": "https://github.com/SpencerWoo/bot_flag_carriers/pull/5 and results/resumed-g3/T-f6891b516561/development.json",
       "generation": 1,
-      "heartbeat_at": "2026-12-12T13:03:27.816988+00:00",
+      "heartbeat_at": "2026-12-12T13:04:13.529139+00:00",
       "last_exit_code": 0,
-      "lease_until": 1797081507.8170102,
+      "lease_until": null,
       "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-f6891b516561-5fc3a4d0; commit/push evidence before review",
       "owner": "codex-host:solo-carrier",
       "resource": "qualification",
-      "status": "running",
+      "result_commit": "f275040e3f23105014f7af2104eca80b2f45542b",
+      "status": "review",
       "title": "Stage a second runner for the final approach",
-      "token": "5fc3a4d0954140e7889f28b9170d712b",
+      "token": null,
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T13:03:53.886670+00:00"
+  "updated_at": "2026-12-12T13:04:13.529185+00:00"
 }
