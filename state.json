@@ -295,6 +295,7 @@
           "summary": "Promote Flag Carriers Master to G4"
         }
       ],
+      "completion_evidence": "Accepted in https://github.com/SpencerWoo/bot_flag_carriers/pull/7 at 5966e6ae33949767ac4a9acd821d7d5dd901f987",
       "created_at": "2026-12-12T13:15:43.776526+00:00",
       "dependencies": [
         "T-04ec42499c87"
@@ -506,6 +507,11 @@
           "at": "2026-12-12T14:20:31.048034+00:00",
           "generation": 1,
           "note": ""
+        },
+        {
+          "action": "done",
+          "at": "2026-12-12T14:20:46.202960+00:00",
+          "evidence": "Accepted in https://github.com/SpencerWoo/bot_flag_carriers/pull/7 at 5966e6ae33949767ac4a9acd821d7d5dd901f987"
         }
       ],
       "evidence": "https://github.com/SpencerWoo/bot_flag_carriers/pull/7 and referee receipt g3-1-466126d78109",
@@ -517,7 +523,7 @@
       "owner": "codex-host:solo-referee",
       "resource": "qualification",
       "result_commit": "98bad634764a5ad2814a988af583a71c321c25f9",
-      "status": "review",
+      "status": "done",
       "title": "Qualify 20436f37e193 against Master G3",
       "token": null,
       "work_branch": "work/T-a9270432140e/893af9f8"
@@ -609,5 +615,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T14:20:31.048045+00:00"
+  "updated_at": "2026-12-12T14:20:46.202996+00:00"
 }
