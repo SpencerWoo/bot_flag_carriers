@@ -3,6 +3,8 @@
   "schema": 2,
   "tasks": {
     "T-04ec42499c87": {
+      "active_run": null,
+      "base_commit": "7428fb72c17cab30ae082ed3ff3d12f6561bce70",
       "created_at": "2026-12-12T13:05:59.439298+00:00",
       "dependencies": [],
       "description": "G3 f587462ab05307ae02185daf1908a6c4010afbfdd58b78594661f58508a60a63 at source 7428fb72c17cab30ae082ed3ff3d12f6561bce70. Replay 24 fresh public-development pairs of G3 against itself, measure where flag races turn, then have the sole Astra/Ultra researcher test an evidence-directed intervention in up to 48 development pairs. Archive diagnosis and per-pair results under results/resumed-g3. Independently qualify any eligible frozen candidate.",
@@ -10,12 +12,23 @@
         {
           "action": "queued",
           "at": "2026-12-12T13:05:59.439333+00:00"
+        },
+        {
+          "action": "claimed",
+          "at": "2026-12-12T13:06:14.510943+00:00",
+          "generation": 1,
+          "owner": "codex-host:solo-carrier"
         }
       ],
-      "generation": 0,
+      "generation": 1,
+      "heartbeat_at": "2026-12-12T13:06:14.510903+00:00",
+      "lease_until": 1797081674.1265936,
+      "owner": "codex-host:solo-carrier",
       "resource": "qualification",
-      "status": "todo",
-      "title": "Diagnose G3 flag races and test an earlier intervention"
+      "status": "claimed",
+      "title": "Diagnose G3 flag races and test an earlier intervention",
+      "token": "ca0e664164554710a0689bfd73765791",
+      "work_branch": "work/T-04ec42499c87/ca0e6641"
     },
     "T-7f166911e65e": {
       "active_run": null,
@@ -294,5 +307,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T13:05:59.439346+00:00"
+  "updated_at": "2026-12-12T13:06:14.511021+00:00"
 }
