@@ -4,5 +4,5 @@ Generated from state.json by this repository's coordinator.
 
 | Task | Status | Owner | Lease expires (UTC) | Work / evidence |
 | --- | --- | --- | --- | --- |
-| T-7f166911e65e: Distinguish replacement flag carriers from original Marshals | review | codex-host:solo-g3-resume | — | https://github.com/SpencerWoo/bot_flag_carriers/pull/4 and results/resumed-g3/T-7f166911e65e/development.json |
+| T-7f166911e65e: Distinguish replacement flag carriers from original Marshals | done | codex-host:solo-g3-resume | — | https://github.com/SpencerWoo/bot_flag_carriers/pull/4 and results/resumed-g3/T-7f166911e65e/development.json |
 | T-89553234ca5b: G3 paired experiment: improve exposed flag routes | done | codex-host:solo-g3-resume | — | https://github.com/SpencerWoo/bot_flag_carriers/pull/3; 7 challenger wins versus 14 G3 wins on 12 mirrored pairs; early rejection. |

@@ -19,6 +19,7 @@
           "summary": "Record the G3 replacement-carrier screen and verified replay"
         }
       ],
+      "completion_evidence": "Accepted in https://github.com/SpencerWoo/bot_flag_carriers/pull/4 at f4a2067cee628c2d5ac4b6e6945b7f6c547e6e5d",
       "created_at": "2026-12-12T12:42:17.212431+00:00",
       "dependencies": [],
       "description": "G3 f587462ab05307ae02185daf1908a6c4010afbfdd58b78594661f58508a60a63 treats a hidden enemy carrying its own flag as rank 10 even after a public Marshal loss. Test opening-carrier identity and public rank inventory when selecting interceptions against G3 replacement couriers. Source d2865fa3e8c8874e8076e4ac6ac849aa89e528cf. One Astra/Ultra agent, 48 development pairs (12-pair early screen), 1200 independent qualification pairs if eligible. Budget 120 minutes, record candidate and per-pair evidence under results/resumed-g3; publish accepted generation through review.",
@@ -84,6 +85,11 @@
           "at": "2026-12-12T12:53:44.942979+00:00",
           "generation": 1,
           "note": ""
+        },
+        {
+          "action": "done",
+          "at": "2026-12-12T12:54:39.304864+00:00",
+          "evidence": "Accepted in https://github.com/SpencerWoo/bot_flag_carriers/pull/4 at f4a2067cee628c2d5ac4b6e6945b7f6c547e6e5d"
         }
       ],
       "evidence": "https://github.com/SpencerWoo/bot_flag_carriers/pull/4 and results/resumed-g3/T-7f166911e65e/development.json",
@@ -95,7 +101,7 @@
       "owner": "codex-host:solo-g3-resume",
       "resource": "qualification",
       "result_commit": "40369d900d15d129c28b5e30574f02d8ea426996",
-      "status": "review",
+      "status": "done",
       "title": "Distinguish replacement flag carriers from original Marshals",
       "token": null,
       "work_branch": "work/T-7f166911e65e/f413314e"
@@ -187,5 +193,5 @@
       "work_branch": "work/T-89553234ca5b/34853408"
     }
   },
-  "updated_at": "2026-12-12T12:53:44.942989+00:00"
+  "updated_at": "2026-12-12T12:54:39.304903+00:00"
 }
