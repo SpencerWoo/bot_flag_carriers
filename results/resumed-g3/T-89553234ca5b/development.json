@@ -1,0 +1,115 @@
+{
+  "iteration": 8,
+  "source": "d0a4295b228766890a93662a29566a138a592285",
+  "parent": "f587462ab05307ae02185daf1908a6c4010afbfdd58b78594661f58508a60a63",
+  "candidate": "5540c08c18af344e3ac8fe8877c45852d47c8ab01a055c23c17a778cef682cdd",
+  "theory": "G3 charges the same exposure cost for the carrier’s next square as for a distant square. When an ally moves to clear the route, G3 can also miss an artillery line that the ally opens onto the stationary carrier. I predict that charging for carrier loss on the actual first action and comparing a second legal route will reduce losses before the next own turn on divergent decisions and increase flag deliveries per game against G3.",
+  "model": "gpt-6.2-astra",
+  "effort": "ultra",
+  "status": "rejected",
+  "total": 12,
+  "overall": {
+    "wins": 7,
+    "masterWins": 14,
+    "games": 24,
+    "edge": -0.2916666666666667
+  },
+  "three": {
+    "wins": 4,
+    "masterWins": 8,
+    "games": 12,
+    "edge": -0.3333333333333333
+  },
+  "four": {
+    "wins": 3,
+    "masterWins": 6,
+    "games": 12,
+    "edge": -0.25
+  },
+  "rows": [
+    {
+      "index": 0,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 186
+    },
+    {
+      "index": 1,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 104
+    },
+    {
+      "index": 2,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 108
+    },
+    {
+      "index": 3,
+      "mode": 4,
+      "wins": 0,
+      "losses": 1,
+      "plies": 99
+    },
+    {
+      "index": 4,
+      "mode": 3,
+      "wins": 0,
+      "losses": 2,
+      "plies": 957
+    },
+    {
+      "index": 5,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 695
+    },
+    {
+      "index": 6,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 94
+    },
+    {
+      "index": 7,
+      "mode": 4,
+      "wins": 1,
+      "losses": 1,
+      "plies": 108
+    },
+    {
+      "index": 8,
+      "mode": 3,
+      "wins": 0,
+      "losses": 2,
+      "plies": 209
+    },
+    {
+      "index": 9,
+      "mode": 4,
+      "wins": 0,
+      "losses": 2,
+      "plies": 1055
+    },
+    {
+      "index": 10,
+      "mode": 3,
+      "wins": 1,
+      "losses": 1,
+      "plies": 118
+    },
+    {
+      "index": 11,
+      "mode": 4,
+      "wins": 0,
+      "losses": 0,
+      "plies": 92
+    }
+  ]
+}
