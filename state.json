@@ -349,12 +349,18 @@
           "at": "2026-12-12T13:41:10.756247+00:00",
           "exit_code": 143,
           "run_id": "de9985f8f72f4aeab54f80b26bd748ec"
+        },
+        {
+          "action": "progress",
+          "at": "2026-12-12T13:41:24.675458+00:00",
+          "generation": 1,
+          "note": "Execution host ended the command after 473 paired deals. Confirmed referee and old supervisor exited. Resume the same frozen trial and its saved pairs."
         }
       ],
       "generation": 1,
-      "heartbeat_at": "2026-12-12T13:39:54.844450+00:00",
+      "heartbeat_at": "2026-12-12T13:41:24.675422+00:00",
       "last_exit_code": 143,
-      "lease_until": 1797083694.8444848,
+      "lease_until": 1797083784.6754534,
       "note": "Execution host ended the command after 473 paired deals. Confirmed referee and old supervisor exited. Resume the same frozen trial and its saved pairs.",
       "owner": "codex-host:solo-referee",
       "resource": "qualification",
@@ -450,5 +456,5 @@
       "work_branch": "work/T-f6891b516561/5fc3a4d0"
     }
   },
-  "updated_at": "2026-12-12T13:41:10.756282+00:00"
+  "updated_at": "2026-12-12T13:41:24.675469+00:00"
 }
