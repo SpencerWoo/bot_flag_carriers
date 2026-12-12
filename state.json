@@ -3,6 +3,8 @@
   "schema": 2,
   "tasks": {
     "T-7f166911e65e": {
+      "active_run": null,
+      "base_commit": "d2865fa3e8c8874e8076e4ac6ac849aa89e528cf",
       "created_at": "2026-12-12T12:42:17.212431+00:00",
       "dependencies": [],
       "description": "G3 f587462ab05307ae02185daf1908a6c4010afbfdd58b78594661f58508a60a63 treats a hidden enemy carrying its own flag as rank 10 even after a public Marshal loss. Test opening-carrier identity and public rank inventory when selecting interceptions against G3 replacement couriers. Source d2865fa3e8c8874e8076e4ac6ac849aa89e528cf. One Astra/Ultra agent, 48 development pairs (12-pair early screen), 1200 independent qualification pairs if eligible. Budget 120 minutes, record candidate and per-pair evidence under results/resumed-g3; publish accepted generation through review.",
@@ -10,12 +12,23 @@
         {
           "action": "queued",
           "at": "2026-12-12T12:42:17.212459+00:00"
+        },
+        {
+          "action": "claimed",
+          "at": "2026-12-12T12:42:27.760027+00:00",
+          "generation": 1,
+          "owner": "codex-host:solo-g3-resume"
         }
       ],
-      "generation": 0,
+      "generation": 1,
+      "heartbeat_at": "2026-12-12T12:42:27.759996+00:00",
+      "lease_until": 1797080247.402065,
+      "owner": "codex-host:solo-g3-resume",
       "resource": "qualification",
-      "status": "todo",
-      "title": "Distinguish replacement flag carriers from original Marshals"
+      "status": "claimed",
+      "title": "Distinguish replacement flag carriers from original Marshals",
+      "token": "f413314ebace4ea7be9a0c574acdc767",
+      "work_branch": "work/T-7f166911e65e/f413314e"
     },
     "T-89553234ca5b": {
       "active_run": null,
@@ -104,5 +117,5 @@
       "work_branch": "work/T-89553234ca5b/34853408"
     }
   },
-  "updated_at": "2026-12-12T12:42:17.212473+00:00"
+  "updated_at": "2026-12-12T12:42:27.760105+00:00"
 }
