@@ -60,20 +60,28 @@
           "action": "checkpoint",
           "at": "2026-12-12T12:40:22.397576+00:00",
           "commit": "6bba5bb71e7da07061808b7c5de0858a59e7ad53"
+        },
+        {
+          "action": "review",
+          "at": "2026-12-12T12:40:59.175343+00:00",
+          "generation": 1,
+          "note": ""
         }
       ],
+      "evidence": "https://github.com/SpencerWoo/bot_flag_carriers/pull/3; 7 challenger wins versus 14 G3 wins on 12 mirrored pairs; early rejection.",
       "generation": 1,
-      "heartbeat_at": "2026-12-12T12:38:49.507344+00:00",
+      "heartbeat_at": "2026-12-12T12:40:59.175298+00:00",
       "last_exit_code": 0,
-      "lease_until": 1797080029.5073714,
+      "lease_until": null,
       "note": "Command exited 0; worktree /home/codex/repos/bot_flag_carriers/.git/botmaster/worktrees/T-89553234ca5b-34853408; commit/push evidence before review",
       "owner": "codex-host:solo-g3-resume",
       "resource": "qualification",
-      "status": "running",
+      "result_commit": "6bba5bb71e7da07061808b7c5de0858a59e7ad53",
+      "status": "review",
       "title": "G3 paired experiment: improve exposed flag routes",
-      "token": "34853408dffc4ef7857efa1d0011739a",
+      "token": null,
       "work_branch": "work/T-89553234ca5b/34853408"
     }
   },
-  "updated_at": "2026-12-12T12:40:22.397608+00:00"
+  "updated_at": "2026-12-12T12:40:59.175354+00:00"
 }
